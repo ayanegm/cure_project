@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508943177302",
+    "project_id": "cure-project-7337b",
+    "storage_bucket": "cure-project-7337b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508943177302:android:21cd6c59556f82ddcd4df7",
+        "android_client_info": {
+          "package_name": "com.example.cure_project_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcshiC5qGOoqCDcuSOJSVQyi_Mj8IX0ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
